@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b32">
+  <meta name="description" content="Saqqez.org — زیرساختی مستقل، باز و جهانی برای ارتباط، مشارکت و پیشرفت جامعه سقز.">
+  <meta property="og:title" content="SAQQEZ — A Connected Community">
+  <meta property="og:description" content="زیرساختی مستقل و باز برای جامعه سقز؛ از شناختن تا مشارکت و ساختن.">
+  <title>SAQQEZ — A Connected Community</title>
+  <style>
+    :root{--green:#173b32;--green2:#28594b;--ink:#202a27;--muted:#68736e;--paper:#f7f7f2;--white:#fff;--line:#e4e8e1;--lime:#d8e6bd;--serif:Georgia,"Times New Roman",serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topbar{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font:700 27px var(--serif);letter-spacing:3px;color:var(--green);direction:ltr}
+    .brand small{display:block;font:10px Tahoma,sans-serif;letter-spacing:2px;color:var(--muted);text-align:left;margin-top:-5px}
+    nav{display:flex;align-items:center;gap:26px;font-size:13px;color:#46534d}
+    nav a:hover{color:var(--green2)}.actions{display:flex;gap:10px;align-items:center}
+    .lang,.menu-btn{border:1px solid var(--line);background:transparent;border-radius:30px;padding:8px 13px;font:12px Tahoma;cursor:pointer;color:var(--green)}
+    .menu-btn{display:none;font-size:18px}
+    .hero{background:var(--green);color:white;position:relative;overflow:hidden}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.13);border-radius:50%;width:520px;height:520px;left:-120px;top:-210px}
+    .hero:after{width:360px;height:360px;left:-40px;top:-130px}
+    .hero-inner{min-height:560px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:40px;padding-top:55px;padding-bottom:65px;position:relative;z-index:1}
+    .eyebrow{font-size:11px;letter-spacing:2px;color:var(--lime);font-weight:bold}
+    h1{font-size:clamp(42px,6vw,76px);line-height:1.2;margin:20px 0 22px;max-width:720px;font-weight:500;letter-spacing:-2px}
+    .hero p{color:#d8e2dc;font-size:17px;max-width:610px;line-height:2.1;margin:0 0 32px}
+    .hero-links{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border-radius:3px;font-size:13px;font-weight:bold}
+    .btn-light{background:var(--lime);color:var(--green)}.btn-outline{border:1px solid rgba(255,255,255,.42);color:white}
+    .hero-art{min-height:330px;display:flex;align-items:center;justify-content:center;position:relative}
+    .seal{width:min(330px,80vw);aspect-ratio:1;border:1px solid rgba(216,230,189,.55);border-radius:50%;display:grid;place-items:center;position:relative}
+    .seal:before{content:"";position:absolute;inset:18px;border:1px solid rgba(216,230,189,.28);border-radius:50%}
+    .seal:after{content:"";position:absolute;width:72%;height:1px;background:rgba(216,230,189,.35);transform:rotate(-45deg)}
+    .seal-text{text-align:center;direction:ltr;z-index:1}.seal-text strong{font:700 43px var(--serif);letter-spacing:4px}.seal-text span{display:block;color:var(--lime);font-size:10px;letter-spacing:3px;margin-top:8px}
+    .intro{padding:90px 0 82px;display:grid;grid-template-columns:.75fr 1.25fr;gap:70px;align-items:start}
+    .section-kicker{color:var(--green2);font-size:11px;letter-spacing:2px;font-weight:bold}
+    h2{font-size:clamp(27px,3vw,39px);line-height:1.5;font-weight:500;margin:12px 0 18px;color:var(--green)}
+    .intro p{font-size:17px;color:#56635c;line-height:2.2;margin:0}
+    .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:86px}
+    .principle{background:var(--white);padding:25px 24px;min-height:155px}.principle b{display:block;color:var(--green);font-size:16px;margin-bottom:8px}.principle span{font-size:13px;color:var(--muted)}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:26px}
+    .section-head h2{margin-bottom:0}.section-head p{color:var(--muted);font-size:13px;margin:0}
+    .modules{padding:0 0 90px}.module-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .module{background:white;border:1px solid var(--line);padding:24px 21px;min-height:210px;transition:.2s}
+    .module:hover{transform:translateY(-3px);border-color:#b6c8b7}.num{font:14px var(--serif);color:#829488;direction:ltr}
+    .module h3{font-size:17px;color:var(--green);margin:18px 0 8px}.module p{font-size:12px;color:var(--muted);line-height:2;margin:0}
+    .statement{background:#e9eee5;padding:70px 0}.statement-inner{display:flex;justify-content:space-between;align-items:center;gap:40px}
+    .statement blockquote{margin:0;color:var(--green);font:clamp(25px,3.3vw,42px)/1.5 var(--serif);max-width:700px;direction:ltr;text-align:left}
+    .statement small{display:block;color:var(--muted);font-size:12px;margin-top:16px}
+    .participate{padding:86px 0;display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .participate p{color:var(--muted);font-size:14px;line-height:2.2}
+    .contact-card{background:var(--green);color:white;padding:30px}.contact-card h3{font-size:20px;font-weight:500;margin:0 0 10px}.contact-card p{color:#d5e0d9;font-size:13px}
+    .contact-card a{display:inline-block;border-bottom:1px solid var(--lime);color:var(--lime);font-size:13px;margin-top:10px;direction:ltr}
+    footer{background:#102d26;color:#dbe4de;padding:30px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer-brand{font:700 22px var(--serif);letter-spacing:3px;direction:ltr}.footer-note{font-size:11px;color:#aabbb0}
+    [data-en]{display:none}body.en{direction:ltr;font-family:Arial,sans-serif}body.en [data-fa]{display:none}body.en [data-en]{display:initial}body.en .intro,body.en .participate{direction:ltr}body.en .intro p,body.en .participate p{text-align:left}body.en .section-head,body.en .statement-inner{direction:ltr}body.en .statement blockquote{text-align:left}
+    @media(max-width:850px){nav{gap:13px}.hero-inner{grid-template-columns:1fr .65fr}.module-grid{grid-template-columns:repeat(2,1fr)}.intro{gap:35px}}
+    @media(max-width:650px){.wrap{width:min(100% - 32px,560px)}.topbar{height:70px}nav{display:none;position:absolute;top:70px;right:0;left:0;background:var(--paper);padding:18px 22px;z-index:5;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.topbar.nav-open nav{display:flex}.menu-btn{display:inline-block}.hero-inner{display:block;padding-top:65px;padding-bottom:60px}.hero-art{min-height:220px;margin-top:25px}.seal{width:220px}.seal-text strong{font-size:30px}.hero p{font-size:15px}.intro{display:block;padding:65px 0}.intro>div+div{margin-top:24px}.principles{grid-template-columns:1fr;margin-bottom:65px}.principle{min-height:0}.section-head{display:block}.section-head p{margin-top:8px}.module-grid{grid-template-columns:1fr 1fr;gap:9px}.module{padding:18px 15px;min-height:190px}.module h3{font-size:15px}.statement{padding:55px 0}.statement-inner{display:block}.statement blockquote{font-size:28px}.participate{display:block;padding:65px 0}.contact-card{margin-top:25px}.footer-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:390px){.module-grid{grid-template-columns:1fr}.actions{gap:6px}.lang{padding:7px 10px}}
+  </style>
+</head>
+<body>
+  <header class="wrap topbar" id="topbar">
+    <a class="brand" href="#">SAQQEZ<small> A CONNECTED COMMUNITY</small></a>
+    <nav aria-label="Main navigation">
+      <a href="#about"><span data-fa>درباره ما</span><span data-en>About</span></a>
+      <a href="#platform"><span data-fa>حوزه‌ها</span><span data-en>Explore</span></a>
+      <a href="#community"><span data-fa>مشارکت</span><span data-en>Participate</span></a>
+      <a href="#contact"><span data-fa>ارتباط</span><span data-en>Contact</span></a>
+    </nav>
+    <div class="actions">
+      <button class="lang" id="langBtn" type="button" aria-label="Change language">EN</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div>
+          <div class="eyebrow"><span data-fa>یک جامعه؛ پیوندهای بی‌مرز</span><span data-en>A CITY. A COMMUNITY. A SHARED FUTURE.</span></div>
+          <h1><span data-fa>سقز؛<br>جامعه‌ای پیوسته،<br>آینده‌ای مشترک.</span><span data-en>Saqqez.<br>A connected community.<br>A shared future.</span></h1>
+          <p><span data-fa>Saqqez.org زیرساختی مستقل، باز و جهانی برای شناختن، ارتباط‌گرفتن، مشارکت و پیشرفت جامعه سقز است؛ بستری برای پیوند مردم، ایده‌ها و ابتکارها.</span><span data-en>Saqqez.org is an independent, open and globally connected civic platform — bringing people, ideas and initiatives together to help the community connect and move forward.</span></p>
+          <div class="hero-links">
+            <a class="btn btn-light" href="#platform"><span data-fa>کاوش در پلتفرم</span><span data-en>Explore the platform</span></a>
+            <a class="btn btn-outline" href="#about"><span data-fa>درباره Saqqez.org</span><span data-en>Our purpose</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="seal"><div class="seal-text"><strong>SAQQEZ</strong><span>FROM LOCAL TO GLOBAL</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="wrap intro" id="about">
+      <div><div class="section-kicker">01 / <span data-fa>هویت ما</span><span data-en>WHO WE ARE</span></div><h2><span data-fa>یک درگاه دیجیتال برای جامعه سقز</span><span data-en>A digital gateway for the people of Saqqez</span></h2></div>
+      <div><p><span data-fa>سقز فقط یک محدوده جغرافیایی نیست؛ شبکه‌ای از مردم، تجربه‌ها، دانش، کسب‌وکارها و ظرفیت‌هایی است که در داخل شهر، سراسر ایران و نقاط مختلف جهان پراکنده‌اند. Saqqez.org برای نزدیک‌تر کردن این ظرفیت‌ها شکل می‌گیرد؛ با حفظ استقلال، گشودگی و امکان مشارکت همگانی.</span><span data-en>Saqqez is more than a place on a map. It is a network of people, experience, knowledge, businesses and capabilities — across the city, throughout Iran and around the world. Saqqez.org exists to connect these resources through an independent and open platform.</span></p></div>
+    </section>
+
+    <section class="wrap principles" aria-label="Our principles">
+      <div class="principle"><b><span data-fa>مستقل</span><span data-en>Independent</span></b><span data-fa>مدیریت و هویت مستقل، همراه با امکان همکاری شفاف.</span><span data-en>Independent in purpose and management, open to transparent collaboration.</span></div>
+      <div class="principle"><b><span data-fa>باز</span><span data-en>Open</span></b><span data-fa>مشارکت برای همه افراد و گروه‌های جامعه.</span><span data-en>Participation open to people and groups across the community.</span></div>
+      <div class="principle"><b><span data-fa>جهانی</span><span data-en>Globally connected</span></b><span data-fa>پیوند سقز با ظرفیت‌ها و فرصت‌های فراتر از مرزها.</span><span data-en>Connecting Saqqez with people and opportunities beyond borders.</span></div>
+    </section>
+
+    <section class="wrap modules" id="platform">
+      <div class="section-head"><div><div class="section-kicker">02 / <span data-fa>حوزه‌های فعالیت</span><span data-en>WHAT WE CONNECT</span></div><h2><span data-fa>یک پلتفرم؛ ظرفیت‌های گوناگون</span><span data-en>One platform. Many possibilities.</span></h2></div><p><span data-fa>بخش‌های پلتفرم به‌تدریج توسعه می‌یابند.</span><span data-en>Platform areas will grow step by step.</span></p></div>
+      <div class="module-grid">
+        <article class="module"><div class="num">01</div><h3><span data-fa>رسانه و اطلاع‌رسانی</span><span data-en>Media & Updates</span></h3><p><span data-fa>اخبار، گزارش‌ها، اطلاعیه‌ها و روایت‌های جامعه.</span><span data-en>News, reports, announcements and community stories.</span></p></article>
+        <article class="module"><div class="num">02</div><h3><span data-fa>فعالیت‌های مدنی</span><span data-en>Civic Activities</span></h3><p><span data-fa>ابتکارهای اجتماعی، فرهنگی، آموزشی و محیط‌زیستی.</span><span data-en>Social, cultural, educational and environmental initiatives.</span></p></article>
+        <article class="module"><div class="num">03</div><h3><span data-fa>شبکه جامعه</span><span data-en>Community Network</span></h3><p><span data-fa>پیوند افراد، گروه‌ها، انجمن‌ها و سازمان‌ها.</span><span data-en>Connecting people, groups, associations and organizations.</span></p></article>
+        <article class="module"><div class="num">04</div><h3><span data-fa>رویدادها و گردهمایی‌ها</span><span data-en>Events & Gatherings</span></h3><p><span data-fa>تقویم رویدادها، نشست‌ها، کارگاه‌ها و برنامه‌ها.</span><span data-en>A shared calendar for events, meetings and workshops.</span></p></article>
+        <article class="module"><div class="num">05</div><h3><span data-fa>پروژه‌های شهری</span><span data-en>City Projects</span></h3><p><span data-fa>شناخت مسائل، هم‌اندیشی و پیگیری راه‌حل‌ها.</span><span data-en>Identifying local challenges and developing solutions.</span></p></article>
+        <article class="module"><div class="num">06</div><h3><span data-fa>کسب‌وکار و اقتصاد</span><span data-en>Business & Economy</span></h3><p><span data-fa>معرفی ظرفیت‌های اقتصادی، خدمات و فرصت‌ها.</span><span data-en>Discovering local businesses, services and opportunities.</span></p></article>
+        <article class="module"><div class="num">07</div><h3><span data-fa>سقز در جهان</span><span data-en>Saqqez Worldwide</span></h3><p><span data-fa>ارتباط جامعه داخل شهر با شبکه جهانی سقزی‌ها.</span><span data-en>Connecting the city with Saqqezis around the world.</span></p></article>
+        <article class="module"><div class="num">08</div><h3><span data-fa>دانش و آرشیو</span><span data-en>Knowledge & Archive</span></h3><p><span data-fa>تاریخ، میراث، اسناد، پژوهش و حافظه جمعی.</span><span data-en>History, heritage, research and shared memory.</span></p></article>
+      </div>
+    </section>
+
+    <section class="statement">
+      <div class="wrap statement-inner"><div><blockquote>“A city connected.<br>A community moving forward.”</blockquote><small><span data-fa>از سقز، برای جامعه‌ای گسترده‌تر.</span><span data-en>Rooted in Saqqez. Connected to the world.</span></small></div><div class="section-kicker">SAQQEZ.ORG</div></div>
+    </section>
+
+    <section class="wrap participate" id="community">
+      <div><div class="section-kicker">03 / <span data-fa>مشارکت</span><span data-en>GET INVOLVED</span></div><h2><span data-fa>این پلتفرم با مشارکت جامعه معنا پیدا می‌کند.</span><span data-en>A platform shaped by its community.</span></h2><p><span data-fa>Saqqez.org با مشارکت افراد، گروه‌ها، متخصصان، کسب‌وکارها و ابتکارهای مستقل توسعه پیدا می‌کند. مسیر مشارکت و همکاری به‌تدریج در همین بستر فراهم خواهد شد.</span><span data-en>Saqqez.org will grow through the participation of individuals, groups, specialists, businesses and independent initiatives. Ways to contribute and collaborate will be introduced here as the platform develops.</span></p></div>
+      <div class="contact-card" id="contact"><h3><span data-fa>در ارتباط بمانید</span><span data-en>Stay connected</span></h3><p><span data-fa>برای پیشنهاد، همکاری یا ارتباط با تیم Saqqez.org می‌توانید از ایمیل زیر استفاده کنید.</span><span data-en>For suggestions, collaboration or general inquiries, contact the Saqqez.org team by email.</span></p><a href="mailto:hello@saqqez.org">hello@saqqez.org</a></div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><div class="footer-brand">SAQQEZ</div><div class="footer-note"><span data-fa>یک جامعه پیوسته؛ از سقز تا جهان.</span><span data-en>A connected community — from Saqqez to the world.</span></div><div class="footer-note">© <span id="year"></span> SAQQEZ.ORG</div></div></footer>
+  <script>
+    const body=document.body, langBtn=document.getElementById('langBtn'), topbar=document.getElementById('topbar');
+    langBtn.addEventListener('click',()=>{const en=!body.classList.contains('en');body.classList.toggle('en',en);document.documentElement.lang=en?'en':'fa';document.documentElement.dir=en?'ltr':'rtl';langBtn.textContent=en?'FA':'EN';document.title=en?'SAQQEZ — A Connected Community':'SAQQEZ — جامعه‌ای پیوسته';});
+    document.getElementById('menuBtn').addEventListener('click',()=>topbar.classList.toggle('nav-open'));
+    document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>topbar.classList.remove('nav-open')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
